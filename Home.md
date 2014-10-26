@@ -1,1 +1,2 @@
-Welcome to the Tutorials-2014 wiki!
+* [LeapTutorial01](wiki/LeapTutorial01)
+* [LeapTutorial02](wiki/LeapTutorial02)
