@@ -6,7 +6,7 @@
 
 1. [Leap Motion のセットアップ](http://sakapon.wordpress.com/2014/09/30/leapmotion-setup/)を参考に、3 つの DLL への参照を追加します。
 
-1. NuGet で KLibrary.ComponentModel をインストールします。
+1. NuGet の [KLibrary.ComponentModel](https://www.nuget.org/packages/KLibrary.ComponentModel/) をインストールします。
 
 1. [FrameListener.cs](https://github.com/sakapon/Tutorials-2014/blob/master/LeapTutorial02/FingersTracker/FrameListener.cs) を追加して実装します。  
   FrameListener クラスは、コールバック方式を実現するための Listener の実装です。
