@@ -9,7 +9,7 @@
 1. NuGet の [KLibrary.ComponentModel](https://www.nuget.org/packages/KLibrary.ComponentModel/) をインストールします。
 
 1. [AppModel.cs](https://github.com/sakapon/Tutorials-2014/blob/master/KinectTutorial02/BodyTracker/AppModel.cs) を追加して実装します。  
-  指先の座標を追跡します。
+関節の座標を追跡します。
 
 1. [MainWindow.xaml](https://github.com/sakapon/Tutorials-2014/blob/master/KinectTutorial02/BodyTracker/MainWindow.xaml) を実装します。  
-  指先の座標を表示するには、ItemsControl コントロールを利用します。
+関節の座標を表示するには、ItemsControl コントロールを利用します。
