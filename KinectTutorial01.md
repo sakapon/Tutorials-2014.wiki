@@ -1,5 +1,10 @@
 深度データを利用してシルエットを表示するサンプルです。
 
+次の 2 種類の実装があります。
+
+* コールバック方式 ([DepthMonitor プロジェクト](https://github.com/sakapon/Tutorials-2014/tree/master/KinectTutorial01/DepthMonitor))
+* ポーリング方式 ([DepthMonitor2 プロジェクト](https://github.com/sakapon/Tutorials-2014/tree/master/KinectTutorial01/DepthMonitor2))
+
 ### 実装手順
 1. Visual Studio で新しいプロジェクトを作成します。  
 [WPF アプリケーション] を選択します。
