@@ -7,6 +7,6 @@
 1. プロジェクトの参照に Microsoft.Kinect.dll 1.8 を追加します。
 
 1. [MainWindow.xaml](https://github.com/sakapon/Tutorials-2014/blob/master/KinectTutorial01/DepthMonitor/MainWindow.xaml) を実装します。  
-InkCanvas コントロールを配置するだけです。
+Image コントロールを配置するだけです。
 
 1. [MainWindow.xaml.cs](https://github.com/sakapon/Tutorials-2014/blob/master/KinectTutorial01/DepthMonitor/MainWindow.xaml.cs) を実装します。
